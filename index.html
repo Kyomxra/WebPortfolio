@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiffany's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/541a79aba6.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    
+                    <script>
+                    (function(){
+                        var text = "Aspiring UI/UX Designer / FrontEnd developer";
+                        function startTyping(){
+                            var el = document.querySelector(".header-text p");
+                            if(!el) return;
+                            el.classList.add("typing");
+                            var i = 0;
+                            function type(){
+                                el.textContent = text.slice(0, i);
+                                i++;
+                                if(i <= text.length){
+                                    setTimeout(type, 80);
+                                } else {
+                                    // pause then restart typing loop
+                                    setTimeout(function(){
+                                        i = 0;
+                                        type();
+                                    }, 2000);
+                                }
+                            }
+                            type();
+                        }
+                        if (document.readyState === "loading") {
+                            document.addEventListener("DOMContentLoaded", startTyping);
+                        } else {
+                            startTyping();
+                        }
+                    })();
+                    </script>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-text">
+                <h1>Welcome to <span>Tiffany Patricia Nova's</span> Portfolio</h1>
+                <p>Aspiring UI/UX Designer / FrontEnd developer</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/Me.jpeg" alt="a picture of Me">
+                </div>
+
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hello! I'm Tiffany Patricia Nova, an aspiring UI/UX Designer and FrontEnd Developer. I have a passion for creating user-friendly and visually appealing digital experiences. I strive to bring innovative ideas to life through my work.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('education')">Education</p>
+                        <p class="tab-links" onclick="opentab('certificates')">Certificates</p>
+                        <p class="tab-links" onclick="opentab('skills')">Soft skills</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="education">
+                        <ul>
+                            <li><span>Universitas Multimedia Nusantara</span><br>Currently pursuing a bachelor's degree in computer science</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="certificates">
+                        <ul>
+                            <li><span>UMN</span><br>Laboratorium Assistant for OS class</li><a href="https://drive.google.com/file/d/1SdX11lfahALcP3m0BdQB8-8t046BTUQJ/view?usp=drive_link">press here for certificate</a>
+                            <li><span>Huawei</span><br>HCIA-openGauss V1.0 Course</li><a href="https://drive.google.com/file/d/1rnTNdqYDndKOqAqhmEudhIHVnbNI2BqZ/view?usp=drive_link">press here for certificate</a>
+                            <li><span>Huawei</span><br>HCIA-AI V3.5 Course</li><a href="https://drive.google.com/file/d/1sGgTubNWTjkqabGA2V2m4L7aLtg5B3zL/view?usp=drive_link">press here for certificate</a>
+                            <li><span>SoloLearn</span><br>Python Intermediate</li><a href="https://drive.google.com/file/d/11uGm2uVtqqhMoElckRVbX2LYRonixOff/view?usp=drive_link">press here for certificate</a>
+                            <li><span>SoloLearn</span><br>Introduction to Python</li><a href="https://drive.google.com/file/d/16zXSLsHxrKfxLGEANKAFzn0JGAfBMjGp/view?usp=drive_link">press here for certificate</a>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="skills">
+                        <ul>
+                            <li><span>Teamwork</span><br>I work effectively with others to achieve shared goals and maintain a positive, collaborative environment.</li>
+                            <li><span>Time Management</span><br>Skilled at planning, prioritizing, and organizing tasks to consistently meet deadlines.</li>
+                            <li><span>Communication</span><br>Able to clearly convey ideas in both written and verbal forms, while also being an attentive listener.</li>
+                            <li><span>Adaptability</span><br>Quick to adjust to new environments, challenges, and shifting priorities.</li>
+                            <li><span>Critical Thinking</span><br>Capable of analyzing information thoroughly to make well-informed and logical decisions.</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Learned CSS and JS</p>
+                </div>
+                <div>
+                    <i class="fa-brands fa-square-figma"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Currently only using tools like figma</p>
+                </div>
+                <div>
+                    <i class="fa-brands fa-android"></i>
+                    <h2>Android App Design</h2>
+                    <p>Currently learning xml and jetpack compose</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Portfolio -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Portfolio</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/smartcram.jpeg" alt="portfolio1">
+                    <div class="layer">
+                        <h3>SmartCram</h3>
+                        <p>Uni prototype project - SmartCram is a website used to help students study.</p>
+                        <a href=https://github.com/Kyomxra/Mock-up-website-SmartCram.git><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="images/recipe.jpeg" alt="portfolio2">
+                    <div class="layer">
+                        <h3>Recipe App - Unfinished</h3>
+                        <p>A mini UI design practice.</p>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="images/FinanceZ.jpeg" alt="portfolio3">
+                    <div class="layer">
+                        <h3>FinanceZ(Android app) - OnGoing</h3>
+                        <p>Mobile app i made using android studio about a finance tracker app for students.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact -->
+<div id="contact">
+    <div class="container">
+        <h1 class="sub-title">Contact Me</h1>
+        <div class="contact-items">
+
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <h3>Phone</h3>
+                <p>+62 815-9876-709</p>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <h3>Email</h3>
+                <p>tpatricianova@gmail.com</p>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-brands fa-linkedin"></i>
+                <h3>LinkedIn</h3>
+                <a href="https://www.linkedin.com/in/tiffany-patricia-nova-5a67432a9" target="_blank">
+                    Visit Profile
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-brands fa-github"></i>
+                <h3>GitHub</h3>
+                <a href="https://github.com/Kyomxra" target="_blank">
+                    View Projects
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- footer -->
+<div id="footer">
+    <p>Thank you for visiting ✨</p>
+</div>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+</body>
+</html>
